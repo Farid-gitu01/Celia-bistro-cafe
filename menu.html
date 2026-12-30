@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Full Menu — The Celia Bistro | Direct &amp; QR Table Ordering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-slot"></div>
+
+  <!-- QR Table Ordering Detected Banner -->
+  <div class="qr-active-banner" id="qr-active-banner" style="display:none;">
+    <div class="container">
+      <div>
+        <strong>QR Table Ordering Active — Table <span id="qr-banner-table">T01</span></strong>
+        <span style="opacity:0.9;margin-left:8px;">Order type is set to <strong>Dine-in</strong> and your table number will be sent with the order.</span>
+      </div>
+      <button type="button" class="btn btn-outline-light btn-sm" id="qr-clear-btn">Switch to Takeaway / Delivery</button>
+    </div>
+  </div>
+
+  <section class="page-banner">
+    <div class="container" style="display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;">
+      <div>
+        <span class="eyebrow" style="color:var(--butter);">Authentic Menu Cards</span>
+        <h1>The Celia Bistro Menu</h1>
+        <p>Every item name, price, description, and dietary badge matches our uploaded menu cards. Select variants (Veg / Chicken) and add-ons directly.</p>
+      </div>
+      <button type="button" class="btn btn-outline-light btn-sm" id="menu-open-cards-btn">View Source Menu Cards</button>
+    </div>
+  </section>
+
+  <!-- Sticky Filter Toolbar -->
+  <div class="menu-toolbar">
+    <div class="container">
+      <div class="menu-toolbar-top">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="menu-search" class="input" placeholder="Search pizza, lasagna, coffee, paneer..." aria-label="Search menu items" />
+        </div>
+        <div class="diet-filters" role="group" aria-label="Dietary Filters">
+          <button type="button" class="chip active" data-diet="all">All</button>
+          <button type="button" class="chip" data-diet="veg"><span class="diet-mark" style="width:13px;height:13px;"></span> Veg</button>
+          <button type="button" class="chip" data-diet="non-veg"><span class="diet-mark non-veg" style="width:13px;height:13px;"></span> Non-Veg</button>
+          <button type="button" class="chip" data-diet="special">Chef's Special</button>
+        </div>
+      </div>
+      <div class="category-rail" id="category-rail"></div>
+    </div>
+  </div>
+
+  <main class="container" style="padding-bottom:100px;">
+    <div class="alert alert-warn" style="margin-top:20px;" id="obscured-price-notice">
+      <div>
+        <strong>Menu Card Note:</strong> Three Iced Coffee items (<em>Iced Latte</em>, <em>Tonic Espresso</em>, and <em>Vietnamese Cold Coffee</em>) had their prices obscured by a screenshot popup on the original uploaded Beverages card. Their prices are honestly marked <strong>Price TBC</strong> until updated by the owner in Admin &rarr; Menu Management.
+      </div>
+    </div>
+    <div id="menu-results"></div>
+  </main>
+
+  <!-- Floating Cart Summary Bar -->
+  <div class="floating-cart-bar" id="floating-cart-bar">
+    <div>
+      <strong id="float-cart-count">0 items</strong>
+      <span style="opacity:0.75;margin:0 8px;">|</span>
+      <span class="mono" style="color:var(--butter);font-weight:700;" id="float-cart-total">₹0</span>
+    </div>
+    <a href="cart.html" class="btn btn-butter btn-sm">View Cart &amp; Checkout &rarr;</a>
+  </div>
+
+  <!-- Customize Item Modal (Variants & Add-ons) -->
+  <div class="modal-backdrop" id="customize-modal">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="cust-title">Customize Item</h3>
+        <button type="button" class="modal-close" data-close-modal="customize-modal">&times;</button>
+      </div>
+      <div class="modal-body" id="cust-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-outline" data-close-modal="customize-modal">Cancel</button>
+        <button type="button" class="btn btn-primary" id="cust-add-btn">Add to Cart — ₹0</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Source Cards Modal -->
+  <div class="modal-backdrop" id="menu-source-modal">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h3>Uploaded Original Menu Cards</h3>
+        <button type="button" class="modal-close" data-close-modal="menu-source-modal">&times;</button>
+      </div>
+      <div class="modal-body" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
+        <img src="assets/menu/source-cards/burgers-pizzas.jpg" alt="Original Card 1" style="border-radius:8px;border:1px solid var(--border);" />
+        <img src="assets/menu/source-cards/pasta-mains.jpg" alt="Original Card 3" style="border-radius:8px;border:1px solid var(--border);" />
+        <img src="assets/menu/source-cards/beverages.jpg" alt="Original Card 2" style="border-radius:8px;border:1px solid var(--border);" />
+      </div>
+    </div>
+  </div>
+
+  <div id="site-footer-slot"></div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/menu-page.js"></script>
+</body>
+</html>

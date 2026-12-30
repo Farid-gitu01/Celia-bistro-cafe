@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Celia Bistro — Direct Ordering, QR Table Menu &amp; Reservations | Nanded, Pune</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-slot"></div>
+
+  <main>
+    <!-- A. HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow hero-eyebrow">Destination Center, Nanded, Pune</span>
+          <h1>Warm plates, <em>thin crusts</em> &amp; coffee ordered directly.</h1>
+          <p class="hero-lead">
+            Welcome to The Celia Bistro. Browse our authentic kitchen menu, scan a QR code at your table, reserve your favourite corner, or order directly from our website without third-party app commissions.
+          </p>
+          <div class="hero-cta-row">
+            <a href="menu.html" class="btn btn-butter btn-lg">Order Online</a>
+            <a href="reservation.html" class="btn btn-accent btn-lg">Book a Table</a>
+            <a href="#featured-menu" class="btn btn-outline-light btn-lg">Explore Menu</a>
+          </div>
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <strong id="hero-menu-count">50</strong>
+              <span>Authentic menu items</span>
+            </div>
+            <div class="hero-fact">
+              <strong>10&Prime;</strong>
+              <span>Thin crust pizzas</span>
+            </div>
+            <div class="hero-fact">
+              <strong>0%</strong>
+              <span>App commission direct</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="assets/images/cafe-interior.jpg" alt="Inside The Celia Bistro dining room with sage-green French doors and warm pendant lighting" />
+          </div>
+          <div class="hero-float-card">
+            <img src="assets/menu/veg-pizza.jpg" alt="Thin crust pizza at The Celia Bistro" />
+            <div>
+              <strong>Direct Kitchen Ordering</strong>
+              <span>Dine-in QR, Takeaway &amp; Demo Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VALUE BAND (Owner Demo Pitch) -->
+    <section class="value-band" aria-label="Digital Bistro Highlights">
+      <div class="container value-grid">
+        <div class="value-item">
+          <span class="value-item-num">01</span>
+          <h3>Direct Website Orders</h3>
+          <p>Customers order straight from The Celia Bistro instead of paying high aggregator commissions.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-item-num">02</span>
+          <h3>QR Table Service</h3>
+          <p>Every table gets its own scannable QR code that automatically tags dine-in orders to the table.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-item-num">03</span>
+          <h3>Smart Reservations</h3>
+          <p>Prevent overlapping bookings with table-aware time slot validation and instant booking IDs.</p>
+        </div>
+        <div class="value-item">
+          <span class="value-item-num">04</span>
+          <h3>Owner Dashboard</h3>
+          <p>Manage live orders, menu pricing, tables, QR codes, customers, and demo analytics in one place.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. FEATURED MENU -->
+    <section class="section-pad" id="featured-menu">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow">Signature Selections</span>
+            <h2 class="section-title">Featured from our kitchen</h2>
+            <p class="section-subtitle">
+              Real items, exact prices, and original food photography extracted directly from The Celia Bistro menu cards.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-outline" id="open-source-cards-btn">View Original Menu Cards</button>
+            <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+          </div>
+        </div>
+        <div class="food-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- C. ABOUT SECTION -->
+    <section class="section-pad about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img class="tall" src="assets/images/cafe-dining-area.jpg" alt="Warm dining corner inside The Celia Bistro" />
+          <div class="about-media-stack">
+            <img src="assets/menu/pasta-lasagna.jpg" alt="Baked Lasagna from The Celia Bistro menu card" />
+            <img src="assets/menu/hot-coffee.jpg" alt="Latte art hot coffee from The Celia Bistro menu card" />
+          </div>
+        </div>
+        <div>
+          <span class="eyebrow">Our Bistro</span>
+          <h2 class="section-title">A welcoming neighborhood table at Destination Center</h2>
+          <p class="section-subtitle" style="margin-top:14px;">
+            Behind the sage-green French doors at Shop no G-14, besides Dominos Pizza, The Celia Bistro brings together comforting bistro plates — crispy 10-inch thin crust pizzas, baked lasagna, Thai curries, grilled chicken steaks, and craft espresso drinks.
+          </p>
+          <ul class="about-list">
+            <li><span class="about-dot"></span><span><strong>Authentic kitchen menu:</strong> Burgers, Veg &amp; Non-Veg Thin Crust Pizzas, Pasta with optional Prawns add-on, Global Mains, Hot Coffee, Frappuccinos, Iced Coffee &amp; Iced Tea.</span></li>
+            <li><span class="about-dot"></span><span><strong>Tailored for repeat guests:</strong> Save your table, track order status live, and skip third-party markups.</span></li>
+            <li><span class="about-dot"></span><span><strong>Built for operations:</strong> The owner dashboard controls prices, availability, tables, and QR codes instantly.</span></li>
+          </ul>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="reservation.html" class="btn btn-primary">Reserve a Table</a>
+            <a href="menu.html" class="btn btn-outline">Browse Complete Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. QR TABLE ORDERING SPOTLIGHT -->
+    <section class="section-pad">
+      <div class="container">
+        <div class="qr-spotlight">
+          <div>
+            <span class="eyebrow" style="color:var(--butter);">Try QR Table Ordering</span>
+            <h2>Scan at the table. Order straight to the kitchen.</h2>
+            <p>
+              In this client demo, select any table below to simulate scanning its physical QR code. The menu opens pre-tagged with that table ID, locks order type to <strong>Dine-in</strong>, and sends the table number right into the Owner Admin Dashboard.
+            </p>
+            <div class="qr-demo-buttons">
+              <button type="button" class="btn btn-butter btn-sm qr-switch" data-table="T01">Preview Table T01</button>
+              <button type="button" class="btn btn-outline-light btn-sm qr-switch" data-table="T02">Preview Table T02</button>
+              <button type="button" class="btn btn-outline-light btn-sm qr-switch" data-table="T03">Preview Table T03</button>
+              <a href="menu.html?table=T01" class="btn btn-accent btn-sm" id="qr-launch-link">Open T01 Menu</a>
+            </div>
+          </div>
+          <div class="qr-preview-box">
+            <div class="qr-holder" id="home-qr-box"></div>
+            <strong id="home-qr-label">Table T01</strong>
+            <span style="font-size:0.75rem;color:var(--ink-muted);" id="home-qr-url">menu.html?table=T01</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. RESTAURANT GALLERY -->
+    <section class="section-pad" style="padding-top:16px;" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Atmosphere &amp; Plates</span>
+          <h2 class="section-title">Inside The Celia Bistro</h2>
+          <p class="section-subtitle">Authentic cafe photography and food imagery cropped directly from the restaurant's menu cards.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-item span-2" data-full="assets/images/cafe-interior.jpg" data-caption="The Celia Bistro — Entrance & Dining Room (Nanded, Pune)">
+            <img src="assets/images/cafe-interior.jpg" alt="The Celia Bistro entrance with French doors" />
+            <span class="gallery-caption">The Celia Bistro Dining Room</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/veg-pizza.jpg" data-caption="Thin Crust Pizza (10 Inch) — from original menu card">
+            <img src="assets/menu/veg-pizza.jpg" alt="Thin crust veg pizza" />
+            <span class="gallery-caption">Thin Crust Pizza</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/burger.jpg" data-caption="Burgers — from original menu card">
+            <img src="assets/menu/burger.jpg" alt="Gourmet burger" />
+            <span class="gallery-caption">Signature Burgers</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/pasta-lasagna.jpg" data-caption="Baked Lasagna (Celia Special) — from original menu card">
+            <img src="assets/menu/pasta-lasagna.jpg" alt="Baked lasagna" />
+            <span class="gallery-caption">Lasagna (Celia Special)</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/mains-chicken-steak.jpg" data-caption="Chicken Steak & Creamy Sauce — from original menu card">
+            <img src="assets/menu/mains-chicken-steak.jpg" alt="Chicken steak plate" />
+            <span class="gallery-caption">Plated Mains</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/mains-khow-suey.jpg" data-caption="Global Mains Rice & Curry — from original menu card">
+            <img src="assets/menu/mains-khow-suey.jpg" alt="Rice and curry platter" />
+            <span class="gallery-caption">Mains &amp; Curries</span>
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/menu/hot-coffee.jpg" data-caption="Hot Coffee & Latte Art — from original menu card">
+            <img src="assets/menu/hot-coffee.jpg" alt="Latte art cup" />
+            <span class="gallery-caption">Hot Espresso Bar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. CONTACT & QUICK RESERVATION -->
+    <section class="section-pad" style="padding-top:12px;" id="contact">
+      <div class="container contact-grid">
+        <div class="info-card">
+          <span class="eyebrow">Visit The Bistro</span>
+          <h2 style="font-size:1.85rem;margin-top:8px;">Location &amp; Contact</h2>
+          <p class="muted" style="margin-top:6px;font-size:0.9rem;">
+            Address provided by client. Missing contact details are clearly marked as placeholders and editable inside Admin Settings.
+          </p>
+          <div class="contact-rows" id="home-contact-rows"></div>
+        </div>
+        <div class="info-card" style="background:var(--butter-soft);border-color:rgba(23,38,77,0.16);display:flex;flex-direction:column;justify-content:space-between;gap:20px;">
+          <div>
+            <span class="eyebrow">Online Table Booking</span>
+            <h2 style="font-size:1.85rem;margin-top:8px;">Planning dinner or coffee?</h2>
+            <p class="muted" style="margin-top:8px;">
+              Reserve online with real demo conflict checks per table. Guests receive a unique booking ID immediately, and the owner can approve, reject, or cancel bookings from the dashboard.
+            </p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="reservation.html" class="btn btn-primary btn-lg">Book a Table</a>
+            <a href="order-tracking.html" class="btn btn-outline btn-lg">Track an Order</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-slot"></div>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightbox-modal">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h3 id="lightbox-title">Gallery Preview</h3>
+        <button type="button" class="modal-close" data-close-modal="lightbox-modal">&times;</button>
+      </div>
+      <div class="modal-body" style="text-align:center;">
+        <img id="lightbox-img" src="" alt="" style="max-height:66vh;margin:0 auto;border-radius:8px;border:1px solid var(--border);" />
+        <p id="lightbox-caption" class="muted" style="margin-top:12px;font-size:0.9rem;"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Original Menu Cards Modal -->
+  <div class="modal-backdrop" id="source-cards-modal">
+    <div class="modal modal-lg">
+      <div class="modal-head">
+        <h3>Original Uploaded Menu Cards (Source of Truth)</h3>
+        <button type="button" class="modal-close" data-close-modal="source-cards-modal">&times;</button>
+      </div>
+      <div class="modal-body" style="display:grid;gap:18px;">
+        <p class="muted" style="font-size:0.88rem;">
+          All 50 menu items, exact prices, dietary indicators, and food photography in this demo were extracted directly from these three original menu card pages. Note: 3 Iced Coffee prices on Card 2 were obscured by a screenshot popup and are honestly marked <strong>Price TBC</strong>.
+        </p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;">
+          <figure style="margin:0;">
+            <img src="assets/menu/source-cards/burgers-pizzas.jpg" alt="Original Card 1: Burgers and Pizzas" style="border-radius:8px;border:1px solid var(--border);" />
+            <figcaption style="font-size:0.78rem;color:var(--ink-muted);margin-top:6px;">Card 1 — Burgers &amp; Thin Crust Pizzas</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="assets/menu/source-cards/pasta-mains.jpg" alt="Original Card 3: Pasta and Mains" style="border-radius:8px;border:1px solid var(--border);" />
+            <figcaption style="font-size:0.78rem;color:var(--ink-muted);margin-top:6px;">Card 2 — Pasta &amp; Mains</figcaption>
+          </figure>
+          <figure style="margin:0;">
+            <img src="assets/menu/source-cards/beverages.jpg" alt="Original Card 2: Beverages" style="border-radius:8px;border:1px solid var(--border);" />
+            <figcaption style="font-size:0.78rem;color:var(--ink-muted);margin-top:6px;">Card 3 — Hot Beverages, Frappe, Iced Coffee &amp; Tea</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    (function () {
+      const Store = window.CeliaStore;
+      const UI = window.CeliaUI;
+
+      UI.renderHeader('home');
+      UI.renderFooter();
+
+      const menu = Store.getMenu();
+      const countEl = document.getElementById('hero-menu-count');
+      if (countEl) countEl.textContent = menu.length;
+
+      // Render Featured Items (8 curated highlights from actual menu)
+      const featured = menu.filter(m => m.featured && m.available !== false).slice(0, 8);
+      const grid = document.getElementById('featured-grid');
+      if (grid) {
+        grid.innerHTML = featured.map(item => `
+          <article class="food-card">
+            <div class="food-media">
+              ${UI.foodImageHTML(item)}
+              <div class="food-media-badges">
+                <div class="food-media-badges-left">${UI.tagsHTML((item.tags || []).slice(0, 2))}</div>
+                ${UI.dietMarkHTML(item.dietary)}
+              </div>
+            </div>
+            <div class="food-body">
+              <div class="food-title-row">
+                <h3 class="food-name">${UI.esc(item.name)}</h3>
+              </div>
+              <p class="food-desc ${item.description ? '' : 'food-desc-empty'}">
+                ${item.description ? UI.esc(item.description) : 'Description not listed on menu card.'}
+              </p>
+              <div class="food-footer">
+                ${UI.priceDisplayHTML(item)}
+                ${(item.priceVariants && item.priceVariants.length) || (item.addons && item.addons.length)
+                  ? `<a href="menu.html#${encodeURIComponent(item.category)}" class="btn btn-primary btn-sm">Customize</a>`
+                  : `<button type="button" class="btn btn-primary btn-sm quick-add" data-id="${UI.esc(item.id)}">Add +</button>`
+                }
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        grid.addEventListener('click', (e) => {
+          const btn = e.target.closest('.quick-add');
+          if (!btn) return;
+          const item = Store.getMenuItem(btn.dataset.id);
+          if (!item || item.price === null) return;
+          Store.addToCart({
+            itemId: item.id,
+            name: item.name,
+            image: item.image,
+            dietary: item.dietary,
+            variant: null,
+            addons: [],
+            unitPrice: item.price,
+            qty: 1
+          });
+          UI.toast(`${item.name} added to cart`, 'success');
+        });
+      }
+
+      // Render Contact Details from Settings (reflects admin updates)
+      const s = Store.getSettings();
+      const contactRows = document.getElementById('home-contact-rows');
+      if (contactRows) {
+        contactRows.innerHTML = `
+          <div class="contact-row"><strong>Address</strong><span>${UI.esc(s.address)}</span></div>
+          <div class="contact-row"><strong>Phone</strong><span>${UI.esc(s.phone)}</span></div>
+          <div class="contact-row"><strong>Instagram</strong><span>${UI.esc(s.instagram)}</span></div>
+          <div class="contact-row"><strong>Hours</strong><span>${UI.esc(s.hours)}</span></div>
+        `;
+      }
+
+      // Interactive QR Preview on Homepage
+      function setPreviewQR(tableId) {
+        const url = UI.buildOrderMenuUrl(tableId);
+        UI.renderQRInto(document.getElementById('home-qr-box'), url, 136);
+        document.getElementById('home-qr-label').textContent = `Table ${tableId}`;
+        document.getElementById('home-qr-url').textContent = `menu.html?table=${tableId}`;
+        const launch = document.getElementById('qr-launch-link');
+        launch.href = `menu.html?table=${encodeURIComponent(tableId)}`;
+        launch.textContent = `Open ${tableId} Menu`;
+        document.querySelectorAll('.qr-switch').forEach(b => {
+          const active = b.dataset.table === tableId;
+          b.className = `btn ${active ? 'btn-butter' : 'btn-outline-light'} btn-sm qr-switch`;
+        });
+      }
+      setPreviewQR('T01');
+      document.querySelectorAll('.qr-switch').forEach(btn => {
+        btn.addEventListener('click', () => setPreviewQR(btn.dataset.table));
+      });
+
+      // Lightbox & Source Cards modals
+      const lbModal = document.getElementById('lightbox-modal');
+      document.getElementById('gallery-grid')?.addEventListener('click', (e) => {
+        const btn = e.target.closest('.gallery-item');
+        if (!btn) return;
+        document.getElementById('lightbox-img').src = btn.dataset.full;
+        document.getElementById('lightbox-img').alt = btn.dataset.caption;
+        document.getElementById('lightbox-caption').textContent = btn.dataset.caption;
+        lbModal.classList.add('open');
+      });
+
+      document.getElementById('open-source-cards-btn')?.addEventListener('click', () => {
+        document.getElementById('source-cards-modal').classList.add('open');
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.getElementById(btn.dataset.closeModal)?.classList.remove('open');
+        });
+      });
+      document.querySelectorAll('.modal-backdrop').forEach(m => {
+        m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('open'); });
+      });
+    })();
+  </script>
+</body>
+</html>

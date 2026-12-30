@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Owner Admin Login — The Celia Bistro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/tokens.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/admin.css" />
+</head>
+<body class="admin-body">
+  <div class="login-shell">
+    <section class="login-visual">
+      <div>
+        <a href="../index.html" class="brand">
+          <span class="brand-mark" style="background:var(--butter);color:var(--navy);">C</span>
+          <span class="brand-text">
+            <span class="brand-name" style="color:var(--cream);">The Celia Bistro</span>
+            <span class="brand-sub" style="color:rgba(249,227,165,0.75);">Owner Control Panel (Demo)</span>
+          </span>
+        </a>
+        <img src="../assets/images/cafe-interior.jpg" alt="The Celia Bistro interior" />
+        <h2 style="color:var(--cream);font-size:2rem;line-height:1.2;">Run direct orders, QR tables &amp; reservations from one screen.</h2>
+        <p style="color:rgba(255,249,234,0.78);margin-top:12px;max-width:44ch;">
+          Simulated owner portal for the client presentation demo. All data lives locally in your browser's LocalStorage.
+        </p>
+      </div>
+      <a href="../index.html" style="color:var(--butter);font-size:0.86rem;font-weight:600;">&larr; Back to Customer Website</a>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-card">
+        <span class="eyebrow">Owner Demo Access</span>
+        <h1 style="font-size:2rem;margin:8px 0 6px;">Sign in to Dashboard</h1>
+        <p class="muted" style="font-size:0.88rem;margin-bottom:22px;">Frontend demo authentication only — not production security.</p>
+
+        <form id="admin-login-form" style="display:grid;gap:14px;">
+          <div class="form-field">
+            <label for="login-email">Email Address</label>
+            <input id="login-email" type="email" class="input" required placeholder="theceliabistro@owner.com" autocomplete="username" />
+          </div>
+          <div class="form-field">
+            <label for="login-password">Password</label>
+            <input id="login-password" type="password" class="input" required placeholder="Enter demo password" autocomplete="current-password" />
+          </div>
+          <div id="login-error" class="alert alert-danger" style="display:none;font-size:0.84rem;"></div>
+          <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Open Admin Dashboard</button>
+          <button type="button" class="btn btn-outline btn-sm" id="fill-demo-btn" style="width:100%;">Auto-fill Demo Credentials</button>
+        </form>
+
+        <div class="cred-hint">
+          <strong>Client Demo Login Credentials:</strong><br />
+          Email: <code>theceliabistro@owner.com</code><br />
+          Password: <code>theceliabistro@123</code>
+        </div>
+        <div style="margin-top:16px;text-align:center;">
+          <a href="../index.html" style="font-size:0.84rem;color:var(--navy);text-decoration:underline;">Return to storefront</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="../js/menu-data.js"></script>
+  <script src="../js/store.js"></script>
+  <script src="../js/admin-auth.js"></script>
+</body>
+</html>

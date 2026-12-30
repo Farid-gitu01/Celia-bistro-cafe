@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Table Reservations — The Celia Bistro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <div id="site-header-slot"></div>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow" style="color:var(--butter);">Online Booking</span>
+      <h1>Reserve a Table</h1>
+      <p>Book your preferred dining slot at The Celia Bistro. Demo logic automatically prevents overlapping reservations for the same table (90-minute dining window).</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="two-col-layout">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 style="font-size:1.55rem;">Reservation Details</h2>
+        </div>
+
+        <form id="reservation-form" class="form-grid">
+          <div class="form-field">
+            <label for="rv-name">Full Name *</label>
+            <input id="rv-name" type="text" class="input" required placeholder="e.g. Siddharth Kale" />
+          </div>
+          <div class="form-field">
+            <label for="rv-phone">Mobile Number *</label>
+            <input id="rv-phone" type="tel" class="input" required placeholder="e.g. 98220 55443" pattern="[0-9+\s-]{8,15}" />
+          </div>
+          <div class="form-field">
+            <label for="rv-date">Date *</label>
+            <input id="rv-date" type="date" class="input" required />
+          </div>
+          <div class="form-field">
+            <label for="rv-time">Preferred Time *</label>
+            <select id="rv-time" class="select" required>
+              <option value="12:00">12:00 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="16:30">4:30 PM</option>
+              <option value="18:00">6:00 PM</option>
+              <option value="19:00" selected>7:00 PM</option>
+              <option value="20:00">8:00 PM</option>
+              <option value="21:00">9:00 PM</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="rv-guests">Number of Guests *</label>
+            <select id="rv-guests" class="select" required>
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="rv-table">Preferred Table (Optional)</label>
+            <select id="rv-table" class="select"></select>
+            <span class="field-hint">Leave on Auto-Assign or pick a specific table.</span>
+          </div>
+          <div class="form-field full">
+            <label for="rv-requests">Special Requests (Optional)</label>
+            <textarea id="rv-requests" class="textarea" placeholder="Birthday celebration, high chair, quiet corner, etc."></textarea>
+          </div>
+          <div class="form-field full">
+            <div id="rv-availability-note" class="alert alert-info" style="font-size:0.84rem;"></div>
+          </div>
+          <div class="form-field full">
+            <div id="rv-error" class="alert alert-danger" style="display:none;"></div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%;">Confirm Table Reservation</button>
+          </div>
+        </form>
+
+        <div id="rv-confirmation" style="display:none;"></div>
+      </div>
+
+      <aside style="display:grid;gap:20px;">
+        <div class="panel" style="padding:0;overflow:hidden;">
+          <img src="assets/images/cafe-interior.jpg" alt="The Celia Bistro dining room" style="width:100%;aspect-ratio:4/3;object-fit:cover;" />
+          <div style="padding:18px;">
+            <h3 style="font-size:1.2rem;margin-bottom:6px;">Dining at The Celia Bistro</h3>
+            <p class="muted" style="font-size:0.86rem;" id="rv-address"></p>
+            <p class="field-hint" style="margin-top:8px;">Hours: <span id="rv-hours"></span></p>
+          </div>
+        </div>
+        <div class="panel">
+          <h3 style="font-size:1.2rem;margin-bottom:10px;">Your Demo Bookings</h3>
+          <div id="rv-recent-list" style="display:grid;gap:10px;"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="site-footer-slot"></div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/reservation-page.js"></script>
+</body>
+</html>

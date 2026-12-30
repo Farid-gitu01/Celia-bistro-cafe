@@ -1,0 +1,196 @@
+/* ============================================================
+   The Celia Bistro — Design Tokens & Reset
+   Palette inspired directly by the original menu cards & cafe interior
+   ============================================================ */
+
+:root {
+  /* Core Brand Palette */
+  --navy: #17264D;
+  --navy-deep: #101B38;
+  --navy-soft: #263A6C;
+  --butter: #F9E3A5;
+  --butter-soft: #FCF0CB;
+  --butter-card: #FAE2A2;
+  --cream: #FFF9EA;
+  --cream-elev: #FFFDF6;
+  --tomato: #C83E32;
+  --tomato-dark: #A52F25;
+  --sage: #5A8272;
+  --sage-soft: #E8F0EC;
+  --veg-green: #1A7F37;
+  --nonveg-red: #B82E24;
+
+  /* Neutrals */
+  --ink: #242424;
+  --ink-muted: #5C584F;
+  --ink-subtle: #837D70;
+  --border: rgba(23, 38, 77, 0.12);
+  --border-strong: rgba(23, 38, 77, 0.24);
+  --white: #FFFFFF;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Spacing & Sizing */
+  --container-max: 1240px;
+  --header-h: 76px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* Subtle Editorial Shadows */
+  --shadow-sm: 0 2px 10px rgba(23, 38, 77, 0.06);
+  --shadow-md: 0 10px 28px rgba(23, 38, 77, 0.09);
+  --shadow-lg: 0 18px 46px rgba(23, 38, 77, 0.14);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur: 0.24s;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.58;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1, h2, h3, h4, h5 {
+  margin: 0;
+  color: var(--navy);
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--tomato);
+}
+
+.eyebrow::before {
+  content: '';
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+}
+
+.section-head {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 36px;
+}
+
+.section-head--split {
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.section-title {
+  font-size: clamp(2rem, 3.6vw, 3rem);
+  color: var(--navy);
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--ink-muted);
+  max-width: 58ch;
+}
+
+.section-pad {
+  padding: 84px 0;
+}
+
+@media (max-width: 768px) {
+  .section-pad { padding: 56px 0; }
+}
+
+.divider-line {
+  height: 1px;
+  background: var(--border);
+  width: 100%;
+}
+
+.muted { color: var(--ink-muted); }
+.text-navy { color: var(--navy); }
+.text-tomato { color: var(--tomato); }
+.text-sage { color: var(--sage); }
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+.mono { font-variant-numeric: tabular-nums; }
